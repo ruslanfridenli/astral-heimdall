@@ -49,3 +49,4 @@
 - patch 48 — astral heimdall — memecoin radar
 - patch 49 — astral heimdall — memecoin radar
 - patch 50 — astral heimdall — memecoin radar
+- patch 51 — astral heimdall — memecoin radar
