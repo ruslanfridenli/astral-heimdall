@@ -23,3 +23,4 @@
 - patch 22 — astral heimdall — memecoin radar
 - patch 23 — astral heimdall — memecoin radar
 - patch 24 — astral heimdall — memecoin radar
+- patch 25 — astral heimdall — memecoin radar
