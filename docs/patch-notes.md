@@ -29,3 +29,4 @@
 - patch 28 — astral heimdall — memecoin radar
 - patch 29 — astral heimdall — memecoin radar
 - patch 30 — astral heimdall — memecoin radar
+- patch 31 — astral heimdall — memecoin radar
