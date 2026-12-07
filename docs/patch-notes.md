@@ -1,3 +1,4 @@
 # patch notes
 - patch 1 — astral heimdall — memecoin radar
 - patch 2 — astral heimdall — memecoin radar
+- patch 3 — astral heimdall — memecoin radar
