@@ -38,3 +38,4 @@
 - patch 37 — astral heimdall — memecoin radar
 - patch 38 — astral heimdall — memecoin radar
 - patch 39 — astral heimdall — memecoin radar
+- patch 40 — astral heimdall — memecoin radar
