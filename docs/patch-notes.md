@@ -10,3 +10,4 @@
 - patch 9 — astral heimdall — memecoin radar
 - patch 10 — astral heimdall — memecoin radar
 - patch 11 — astral heimdall — memecoin radar
+- patch 12 — astral heimdall — memecoin radar
