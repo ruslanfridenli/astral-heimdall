@@ -13,3 +13,4 @@
 - patch 12 — astral heimdall — memecoin radar
 - patch 13 — astral heimdall — memecoin radar
 - patch 14 — astral heimdall — memecoin radar
+- patch 15 — astral heimdall — memecoin radar
