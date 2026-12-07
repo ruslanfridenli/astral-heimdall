@@ -70,3 +70,4 @@
 - patch 69 — astral heimdall — memecoin radar
 - patch 70 — astral heimdall — memecoin radar
 - patch 71 — astral heimdall — memecoin radar
+- patch 77 — astral heimdall — memecoin radar
